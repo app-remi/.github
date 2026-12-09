@@ -46,6 +46,6 @@ Em breve no **Google Play** e na **App Store**. Enquanto isso, experimente a dem
 
 ## Fale com a gente
 
-Dúvidas, sugestões ou problemas: **rp4corporation@gmail.com** ou a página de [Ajuda](https://rpa-ent.web.app/ajuda).
+Dúvidas, sugestões ou problemas: **contatoremiapp@gmail.com** ou a página de [Ajuda](https://rpa-ent.web.app/ajuda).
 
 <p align="center"><img src="assets/icon.png" alt="" width="56"><br><sub>Feito no Brasil para quem vende fiado.</sub></p>
